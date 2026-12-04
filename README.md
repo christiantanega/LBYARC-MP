@@ -51,4 +51,4 @@ These screenshots show the captured program output, including the C known-answer
 
 ## Submission video
 
-The 5–10 minute demo has not been recorded. For the recording, show `main.c`, `dot.c`, and `dot.asm`; explain the argument registers and scalar instructions; then build and run both x64 configurations and walk through the correctness checks, memory fallback, and timing table. Add the recording link here before submission and confirm the instructor can access both the GitHub repository and the video.
+https://drive.google.com/file/d/1zOFeTNz29ZHlsFBQM7vlW3TrGyJm7fwX/view?usp=sharing
